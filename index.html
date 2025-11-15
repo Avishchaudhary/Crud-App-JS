@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager App</title>
+    <link rel="stylesheet" href="css/design.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="scripts/controller.js" type="module"></script>
+</head>
+<body>
+    <div id="root">
+        <header>
+            <h1>ToDo App</h1>
+        </header>
+        <main>
+            <section class="card">
+                <div class="grid">
+                <div class="field">
+                    <label for="">Id</label>
+                    <label id="id" >
+                </div>
+
+                <div class="field">
+                    <label for="">Name</label>
+                    <input id="name" type="text" placeholder="Type Task Name">
+                </div>
+
+                <div class="field">
+                    <label for="">Desc</label>
+                    <textarea id="desc" rows="5" cols="30"></textarea>
+                </div>
+                </div>
+                <div class="row">
+                    <h4>Total Records <span id="total"></span>  Mark Records <span id="mark-total"></span>  UnMark Records <span id="unmark-total"></span></h4>
+                </div>
+                <!-- For Buttons -->
+                 <div class="rows">
+                    <button id="add" class="primary">Add</button>
+                    <button id="delete" class="danger">Delete</button> 
+                    <button id="update">Update</button>
+                    <button id="save">Save</button>
+                    <button id="search">Search</button>
+                    <button>clear All</button>
+                 </div>
+                 <hr>
+                 <div class="list">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Id</th>
+                                <th>Name</th>
+                                <th>Desc</th>
+                                <th>Operation</th>
+                            </tr>
+                        </thead>
+                        <tbody id="task-list">
+                            <!-- All the records will be render/print here dynamically-->
+
+                        </tbody>
+                    </table>
+                 </div>
+            </section>
+        </main>
+        <footer>
+            <h6>Powered by Avish Chaudhary</h6>
+        </footer>
+        <!-- popup code start for search tab -->
+         <div id="searchPopup" class ="popup" >
+            <button id="closePopup">X</button>
+            <h2>Search By Id</h2>
+            <input id="search-id" type="text" placeholder="Type To Search By Id">
+         </div>
+         <!-- pop up code end -->
+    </div>
+</body>
+</html>

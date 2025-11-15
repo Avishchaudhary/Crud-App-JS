@@ -1,0 +1,133 @@
+body{
+    margin: 0; 
+    font-family: sans-serif;
+    background-color: lightgray ;
+    
+}
+/* for id  access*/
+
+#root{
+    margin: 24px auto;
+    padding: 10px;
+}
+
+/* for element accessing */
+header , footer{
+    margin-bottom: 12px;
+}
+footer h6{
+    font-size: 20px;
+    color: black;
+}
+header h1{
+    font-size: 24px;
+    margin: 0 0 6px;
+    color: black;
+}
+/* To access class */
+.card{
+    border:1px solid red;
+    border-radius: 10px;
+    padding: 14px;
+    margin-top: 10px;
+}
+.grid{
+    display: grid;
+    gap: 12px;
+}
+
+.field{
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+label{
+    font-size: 14px;
+}
+/* To access attributes */
+input[type='text'],textarea{
+    width: 75%;
+    padding: 10px 12px;
+    border: 1px solid violet;
+    border-radius: 10px;
+    background-color: white;
+    font-size: 14px;
+}
+.red{
+    background-color: lightcoral;
+}
+.row{
+    display: flex;
+    gap:6px;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-bottom: 10px;
+}
+button:disabled{
+    background-color : grey !important;
+}
+button{
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid green;
+    background-color: rgb(82, 186, 186);
+    cursor: pointer;
+    font-size: 18px;
+}
+button.primary{
+    background-color: teal;
+    color: white;
+}
+button.danger{
+    background-color: rgb(231, 54, 54);
+    color: white;
+}
+.list{
+    overflow-x: auto;
+}
+table{
+    width: 100%;
+    font-size: 14px;
+}
+thead th{
+    text-align: center;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.718);
+    color: white;
+    border-bottom: 1px solid green;
+    white-space: nowrap;
+}
+
+tbody td{
+    padding: 10px;
+    border:2px solid;
+    border-bottom: 1px solid violet;
+}
+/* tbody tr:hover{
+    background-color: rgb(227, 230, 230);
+    opacity: 0.9;
+} */
+.icon{
+    color: chocolate;
+    font-size: 15px;
+    cursor: pointer;
+    margin-right: 20px;
+}
+/* pop up code */
+.popup{
+    background-color: lightcoral;
+    padding: 20px;
+    border-radius: 20px;
+    min-width: 300px;
+    text-align: center;
+}
+.popup.hide{
+    display: none;
+}
+#closePopup{
+    border: none;
+    background-color: node;
+    font-size: 20px;
+    float: right;
+    cursor: pointer;
+}
